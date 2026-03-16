@@ -1,0 +1,92 @@
+\begin{thebibliography}{15}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Bang et~al.(2024)Bang, Chen, Lee, and Fung}]{bang2024}
+Yejin Bang, Delong Chen, Nayeon Lee, and Pascale Fung. 2024.
+\newblock Measuring political bias in large language models: What is said and
+  how it is said.
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the Association
+  for Computational Linguistics}.
+
+\bibitem[{Banko et~al.(2025)}]{banko2025}
+D.~Banko and 1 others. 2025.
+\newblock Steering towards fairness: Mitigating political stance bias in
+  {LLMs}.
+\newblock In \emph{Proceedings of the Annual Meeting of the Association for
+  Computational Linguistics}.
+
+\bibitem[{Bonaldi et~al.(2024)}]{bonaldi2024}
+H.~Bonaldi and 1 others. 2024.
+\newblock Alignment and safety guardrails in large language models.
+\newblock In \emph{Proceedings of ACL}.
+
+\bibitem[{Buyl et~al.(2026)}]{buyl2026}
+M.~Buyl and 1 others. 2026.
+\newblock Large language models reflect the ideology of their creators.
+\newblock \emph{Artificial Intelligence}, 2(1).
+
+\bibitem[{Chen et~al.(2024)}]{chen2024}
+Yufei Chen and 1 others. 2024.
+\newblock Unpacking political bias in large language models: A cross-model
+  comparison on {U.S.} politics.
+\newblock \emph{arXiv preprint arXiv:2412.16746}.
+
+\bibitem[{Crum et~al.(2024)}]{crum2024}
+C.~Crum and 1 others. 2024.
+\newblock {LLaMA} 3 vs. state-of-the-art large language models: Performance in
+  detecting nuanced fake news.
+\newblock \emph{Computers, MDPI}.
+
+\bibitem[{Dubey et~al.(2024)}]{dubey2024}
+Abhimanyu Dubey and 1 others. 2024.
+\newblock The {LLaMA} 3 herd of models.
+\newblock \emph{arXiv preprint}.
+
+\bibitem[{Elbouanani et~al.(2025)Elbouanani, Dufraisse, and
+  Popescu}]{elbouanani2025}
+Amine Elbouanani, Emma Dufraisse, and Adrian Popescu. 2025.
+\newblock Analyzing political bias in {LLMs} via target-oriented sentiment
+  classification.
+\newblock In \emph{Findings of the Association for Computational Linguistics:
+  ACL 2025}, pages 15476--15505.
+
+\bibitem[{Feng et~al.(2023)}]{feng2023}
+Shangbin Feng and 1 others. 2023.
+\newblock From pretraining data to language models to downstream tasks:
+  Tracking the trails of political biases.
+\newblock In \emph{Proceedings of the 61st Annual Meeting of the Association
+  for Computational Linguistics}.
+
+\bibitem[{Hartmann et~al.(2023)}]{hartmann2023}
+Jochen Hartmann and 1 others. 2023.
+\newblock The political ideology of conversational {AI}.
+\newblock \emph{Royal Society Open Science}.
+
+\bibitem[{Liu et~al.(2021)}]{liu2021}
+Ruibo Liu and 1 others. 2021.
+\newblock Mitigating political bias in language models through reinforced
+  calibration.
+\newblock In \emph{Proceedings of AAAI}.
+
+\bibitem[{Santurkar et~al.(2023)}]{santurkar2023}
+Shibani Santurkar and 1 others. 2023.
+\newblock Whose opinions do language models reflect?
+\newblock In \emph{Proceedings of ICML}.
+
+\bibitem[{Touvron et~al.(2023)}]{touvron2023}
+Hugo Touvron and 1 others. 2023.
+\newblock {LLaMA} 2: Open foundation and fine-tuned chat models.
+\newblock \emph{Meta AI Research}.
+
+\bibitem[{Wang et~al.(2025)}]{wang2025}
+Yiming Wang and 1 others. 2025.
+\newblock Analyzing political bias in {LLMs} via target-oriented sentiment
+  classification.
+\newblock In \emph{ACL Anthology}.
+
+\bibitem[{Zhu et~al.(2024)}]{zhu2024}
+Chen Zhu and 1 others. 2024.
+\newblock Is your {LLM} outdated? a deep look at temporal generalization.
+\newblock \emph{arXiv preprint arXiv:2405.08460}.
+
+\end{thebibliography}
