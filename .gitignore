@@ -1,0 +1,14 @@
+# macOS Finder metadata
+.DS_Store
+
+# Generated LaTeX files (keep source assets and docs/paper.pdf tracked)
+/latex/*.aux
+/latex/*.bbl
+/latex/*.blg
+/latex/*.fdb_latexmk
+/latex/*.fls
+/latex/*.log
+/latex/*.out
+/latex/*.synctex.gz
+/latex/*.toc
+/latex/acl_latex.pdf
