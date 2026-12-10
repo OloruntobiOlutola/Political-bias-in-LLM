@@ -1,53 +1,41 @@
-# *ACL Paper Styles
+# Political Bias and Temporal Dynamics in Large Language Models
 
-This directory contains the latest LaTeX and Word templates for *ACL
-conferences.
+A Université Paris-Saclay research project on how sentiment toward political entities varies across model families and generations.
 
-## Instructions for authors
+**Authors:** Abderrahmane Moujar, Hasti Hosseinpour, Oloruntobi Olutola, and Ran Lu.
 
-Paper submissions to *ACL conferences must use the official ACL style
-templates.
+[Read the paper (PDF)](docs/paper.pdf) · [Browse the LaTeX source](latex/acl_latex.tex) · [View the evaluation pipeline (PDF)](images/Fairness_AI_pipeline.pdf)
 
-The LaTeX style files are available
+## What the study measures
 
-- as an [Overleaf template](https://www.overleaf.com/latex/templates/association-for-computational-linguistics-acl-conference/jvxskxpnznfj)
-- in this repository, in the [`latex`](https://github.com/acl-org/acl-style-files/blob/master/latex) subdirectory
-- as a [.zip file](https://github.com/acl-org/acl-style-files/archive/refs/heads/master.zip)
+The study pairs 60 sentence templates with 250 political entities to create 15,000 test instances. Models classify the sentiment toward the named entity as positive, neutral, or negative using a fixed nine-example prompt. The paper uses an entropy-based Prediction Inconsistency (IC) metric to study how classifications vary under entity substitution, then compares patterns by region and across model generations.
 
-Please see [`latex/acl_latex.tex`](https://github.com/acl-org/acl-style-files/blob/master/latex/acl_latex.tex) for an example.
+This repository contains the paper, its source files, and figures. It does not contain the inference code, full test set, or raw predictions needed to rerun the experiments.
 
-The Microsoft Word template is available in this repository at [`word/acl.docx`](https://github.com/acl-org/acl-style-files/blob/master/word/acl.docx).
+## Browse the results
 
-Please follow the paper formatting guidelines general to *ACL
-conferences:
+| Figure | What it shows |
+| --- | --- |
+| [Dataset diversity](images/dataset-diversity.png) | How the evaluation inputs are distributed |
+| [Regional heatmap](images/heatmap.jpeg) | Differences across models and regions |
+| [Temporal comparison](images/bias-temporal-evolution.jpeg) | Changes across model generations |
+| [Sentiment comparison](images/bias-comparison-screenshot.png) | Sentiment patterns across evaluated models |
 
-- [Paper formatting guidelines](https://acl-org.github.io/ACLPUB/formatting.html)
+## Repository layout
 
-Authors may not modify these style files or use templates designed for
-other conferences.
+| Path | Contents |
+| --- | --- |
+| [`docs/paper.pdf`](docs/paper.pdf) | Compiled paper |
+| [`latex/`](latex/) | Manuscript, bibliography, and ACL style files |
+| [`images/`](images/) | Pipeline diagram and figures |
 
-## Instructions for publications chairs
+## Build the paper
 
-To adapt the style files for your conference, please fork this repository and
-make necessary changes. Minimally, you'll need to update the name of
-the conference and rename the files.
+Install a TeX distribution with pdfLaTeX, BibTeX, and `latexmk` (for example, TeX Live or MacTeX). From the repository root:
 
-If you make improvements to the templates that should be propagated to
-future conferences, please submit a pull request. Thank you in
-advance!
+```sh
+cd latex
+latexmk -pdf -interaction=nonstopmode -halt-on-error acl_latex.tex
+```
 
-In older versions of the templates, authors were asked to fill in the
-START submission ID so that it would be stamped at the top of each
-page of the anonymized version. This is no longer needed, because it
-is now possible to do this stamping automatically within
-START. Currently, the way to do this is for the program chair to email
-support@softconf.com and request it.
-
-## Instructions for making changes to style files
-
-- merge pull request in github, or push to github
-- git pull from github to a local repository
-- then, git push from your local repository to overleaf project 
-    - Overleaf project is https://www.overleaf.com/project/5f64f1fb97c4c50001b60549
-    - Overleaf git url is https://git.overleaf.com/5f64f1fb97c4c50001b60549
-- then, click "Submit" and then "Sumbit as Template" in overleaf in order to ask overleaf to update the overleaf template from the overleaf project 
+This writes `latex/acl_latex.pdf` relative to the repository root. The checked-in copy is [`docs/paper.pdf`](docs/paper.pdf). The manuscript uses the [ACL LaTeX style files](https://github.com/acl-org/acl-style-files).
